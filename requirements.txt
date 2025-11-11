@@ -1,0 +1,16 @@
+# Core ML
+torch
+scikit-learn
+statsmodels
+
+# Data & Signal Processing
+pandas
+numpy
+yfinance
+pandas-ta
+vmdpy
+
+# Visualization & App
+streamlit
+plotly
+matplotlib
